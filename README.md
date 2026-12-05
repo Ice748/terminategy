@@ -55,3 +55,8 @@ If you want to *build* the project, here's a simple instruction to build the gam
 2. Open your terminal.
 3. Run `git clone https://github.com/Ice748/terminategy.git` and then `cd terminategy`.
 4. After that, run `cargo run` and ***enjoy! :D***
+
+---
+
+## Tech Stack
+- **Programming Language**: [Rust](https://rust-lang.org)
