@@ -20,10 +20,10 @@ fn main() {
   loop {
     clear();
     println!("Terminategy\n");
-    println!("@ Play");
-    println!("  Exit\n");
+    println!("{} Play", if num == 0 {"@"} else {" "});
+    println!("{} Exit\n", if num == 1 {"@"} else {" "});
 
-    print!("(w or s) > ");
+    print!("(w, s or e) > ");
     io::stdout()
       .flush()
       .unwrap();
@@ -34,6 +34,7 @@ fn main() {
     match cmd.trim().to_ascii_lowercase().as_str() {
       "w" => {if num == 1 {num = 0}}
       "s" => {if num == 0 {num = 1}}
+      "e" => {if num == 0 {mode_select()} else {break}}
       _ => {}
     }
     cmd.clear();
