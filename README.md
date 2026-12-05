@@ -1,7 +1,9 @@
 <div align="center">
 
 # Terminategy
-A TUI game about making strategy to escape the dungeon.  
+A terminal-based puzzle game where you  
+don't just control a character — you program their movement.  
+
 *Can you escape all **15 levels?***
 
 <br>
@@ -19,6 +21,14 @@ Instead of moving step-by-step, you write a sequence of commands (like `wwaassaa
 If you reach the door — you advance to the next level. Hit an obstacle or fail the route? You start the level over.
 
 With **15 levels** of increasing difficulty, it will test your spatial awareness and planning skills.
+
+## Features
+- **TUI**: Lightweight, fast, and runs right in your terminal.
+- **Strategic Gameplay**: Plan the whole route before making a single move.
+- **15 Challenging Levels**: From simple straight lines to complex mazes.
+- **Blazingly Fast**: Written in Rust for maximum performance.
+
+---
 
 ## Controls
 The game relies on a simple sequence of ***WASD**-like* inputs. 
