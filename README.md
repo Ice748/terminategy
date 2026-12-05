@@ -60,3 +60,16 @@ If you want to *build* the project, here's a simple instruction to build the gam
 
 ## Tech Stack
 - **Programming Language**: [Rust](https://rust-lang.org)
+
+---
+
+## Arni
+```text
+|\__/ |  ( )
+|o o  |   ) )
+```
+This is **Arni**.  
+He's mascot of this project!
+
+## Support ❤️
+You can easily support this game — just *star* this repository and you'll make me ***REALLY happy! :D***
