@@ -11,3 +11,11 @@ A TUI game about making strategy to escape the dungeon.
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
 
 </div>
+
+## About
+**Terminategy** is a terminal-based puzzle game where you don't just control a character — you *program* their movement.
+
+Instead of moving step-by-step, you write a sequence of commands (like `wwaassaawwwdd`). Once you hit enter, your character executes the entire sequence. You must carefully plan your route to navigate around obstacles.  
+If you reach the door — you advance to the next level. Hit an obstacle or fail the route? You start the level over.
+
+With **15 levels** of increasing difficulty, it will test your spatial awareness and planning skills.
