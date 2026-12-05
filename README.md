@@ -28,6 +28,13 @@ With **15 levels** of increasing difficulty, it will test your spatial awareness
 - **15 Challenging Levels**: From simple straight lines to complex mazes.
 - **Blazingly Fast**: Written in Rust for maximum performance.
 
+## Installation
+If you want to challenge yourself, here's a simple instruction to install the game:
+1. Go to the [Releases](https://github.com/Ice748/terminategy/releases) page.
+2. Open the *latest release*.
+3. Download the `terminategy.exe`.
+4. Open file you just installed and ***enjoy! :D***
+
 ---
 
 ## Controls
