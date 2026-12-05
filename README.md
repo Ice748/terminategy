@@ -28,15 +28,6 @@ With **15 levels** of increasing difficulty, it will test your spatial awareness
 - **15 Challenging Levels**: From simple straight lines to complex mazes.
 - **Blazingly Fast**: Written in Rust for maximum performance.
 
-## Installation
-If you want to challenge yourself, here's a simple instruction to install the game:
-1. Go to the [Releases](https://github.com/Ice748/terminategy/releases) page.
-2. Open the *latest release*.
-3. Download the `terminategy.exe`.
-4. Open file you just installed and ***enjoy! :D***
-
----
-
 ## Controls
 The game relies on a simple sequence of ***WASD**-like* inputs. 
 
@@ -48,3 +39,19 @@ The game relies on a simple sequence of ***WASD**-like* inputs.
 | `d` | Move Right |
 
 Then press `Enter` to execute the move. If you hit a wall, you'll have to try a different path!
+
+---
+
+## Installation
+If you want to *challenge* yourself, here's a simple instruction to install the game:
+1. Go to the [Releases](https://github.com/Ice748/terminategy/releases) page.
+2. Open the *latest release*.
+3. Download the `terminategy.exe`.
+4. Open file you just installed and ***enjoy! :D***
+
+## How to Build
+If you want to *build* the project, here's a simple instruction to build the game:
+1. Make sure you have **Git** and **Rust** on your PC.
+2. Open your terminal.
+3. Run `git clone https://github.com/Ice748/terminategy.git` and then `cd terminategy`.
+4. After that, run `cargo run` and ***enjoy! :D***
