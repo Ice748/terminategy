@@ -19,3 +19,15 @@ Instead of moving step-by-step, you write a sequence of commands (like `wwaassaa
 If you reach the door — you advance to the next level. Hit an obstacle or fail the route? You start the level over.
 
 With **15 levels** of increasing difficulty, it will test your spatial awareness and planning skills.
+
+## Controls
+The game relies on a simple sequence of ***WASD**-like* inputs. 
+
+| Key | Action |
+| --- | --- |
+| `w` | Move Up |
+| `s` | Move Down |
+| `a` | Move Left |
+| `d` | Move Right |
+
+Then press `Enter` to execute the move. If you hit a wall, you'll have to try a different path!
