@@ -23,7 +23,7 @@ fn main() {
     println!("{} Play", if num == 0 {"@"} else {" "});
     println!("{} Exit\n", if num == 1 {"@"} else {" "});
 
-    print!("(w, s or e) > ");
+    print!("> ");
     io::stdout()
       .flush()
       .unwrap();
@@ -50,7 +50,7 @@ fn mode_select() {
     println!(" {} Story", if num == 0 {"@"} else {" "});
     println!(" Endless {}\n", if num == 1 {"@"} else {" "});
 
-    print!("(w, s or e) > ");
+    print!("> ");
     io::stdout()
       .flush()
       .unwrap();
