@@ -67,3 +67,6 @@ fn mode_select() {
     cmd.clear();
   }
 }
+
+fn story() {}
+fn endless() {}
