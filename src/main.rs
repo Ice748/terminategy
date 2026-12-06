@@ -40,3 +40,30 @@ fn main() {
     cmd.clear();
   }
 }
+
+fn mode_select() {
+  let mut cmd = String::new();
+  let mut num: i8 = 0;
+  loop {
+    clear();
+    println!("Select game mode:");
+    println!(" {} Story", if num == 0 {"@"} else {" "});
+    println!(" Endless {}\n", if num == 1 {"@"} else {" "});
+
+    print!("(w, s or e) > ");
+    io::stdout()
+      .flush()
+      .unwrap();
+    io::stdin()
+      .read_line(&mut cmd)
+      .expect("Failed to read line.");
+
+    match cmd.trim().to_ascii_lowercase().as_str() {
+      "w" => {if num == 1 {num = 0}}
+      "s" => {if num == 0 {num = 1}}
+      "e" => {if num == 0 {story()} else {endless()}}
+      _ => {}
+    }
+    cmd.clear();
+  }
+}
