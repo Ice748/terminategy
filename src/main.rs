@@ -1,6 +1,11 @@
 use std::io::{self, Write};
 use std::process::Command;
 
+struct Vector2 {
+    x: i8,
+    y: i8,
+}
+
 fn clear() {
     if cfg!(target_os = "windows") {
         Command::new("cmd")
@@ -69,5 +74,28 @@ fn mode_select() {
     }
 }
 
-fn story() {}
+fn story() {
+    let mut map = String::from(concat!(
+        "Use  ## ## Level\n",
+        "WASD #   # 1-1\n",
+        "to   #   #\n",
+        "move #   #\n",
+        "     # @ #\n",
+        "     #####\n"
+    ));
+    let mut pos = Vector2 {
+        x: 8,
+        y: 4,
+    };
+    let mut cmd = String::new();
+
+    print!("{map}\n> ");
+    io::stdout()
+        .flush()
+        .unwrap();
+    io::stdin()
+        .read_line(&mut cmd)
+        .expect("Failed to read line.");
+}
+
 fn endless() {}
