@@ -1,5 +1,7 @@
 use std::io::{self, Write};
 use std::process::Command;
+use std::thread;
+use std::time::Duration;
 
 struct Vector2 {
     x: i8,
@@ -17,6 +19,10 @@ fn clear() {
             .status()
             .unwrap();
     }
+}
+
+fn get_char_by_pos(map: &[String], pos: Vector2) -> char {
+    map[pos.y as usize].chars().nth(pos.x as usize).unwrap()
 }
 
 fn main() {
@@ -75,27 +81,39 @@ fn mode_select() {
 }
 
 fn story() {
-    let mut map = String::from(concat!(
-        "Use  ## ## Level\n",
-        "WASD #   # 1-1\n",
-        "to   #   #\n",
-        "move #   #\n",
-        "     # @ #\n",
-        "     #####\n"
-    ));
+    let mut map: Vec<String> = vec![
+        String::from("Use  ## ## Level\n"),
+        String::from("WASD #   # 1-1\n"),
+        String::from("to   #   #\n"),
+        String::from("move #   #\n"),
+        String::from("     # @ #\n"),
+        String::from("     #####\n"),
+    ];
     let mut pos = Vector2 {
-        x: 8,
+        x: 7,
         y: 4,
     };
     let mut cmd = String::new();
 
-    print!("{map}\n> ");
+    print!("{}\n> ", map.join(""));
     io::stdout()
         .flush()
         .unwrap();
     io::stdin()
         .read_line(&mut cmd)
         .expect("Failed to read line.");
+
+    for c in cmd.trim().chars() {
+        
+        match c.to_ascii_lowercase() {
+            'w' => {if get_char_by_pos(&map, pos.y + 1) != '#' {pos.y -= 1}}
+            'a' => {if get_char_by_pos(&map, pos.x - 1) != '#' {pos.x -= 1}}
+            's' => {if get_char_by_pos(&map, pos.y - 1) != '#' {pos.y += 1}}
+            'd' => {if get_char_by_pos(&map, pos.x + 1) != '#' {pos.x += 1}}
+            _ => {}
+        }
+        thread::sleep(Duration::from_secs_f32(0.25));
+    }
 }
 
 fn endless() {}
